@@ -1,6 +1,6 @@
 # Steel Front WW3
 
-A real time strategy game by ZimeLL Studios. Build a base, raise an army and fight a 24 mission campaign across the Middle East, on land, at sea and in the air.
+A real time strategy game by ZimeLL Studio. Build a base, raise an army and fight a 24 mission campaign across the Middle East, on land, at sea and in the air.
 
 This page holds the free demo downloads only. Game page, trailer and screenshots: https://play.zimell.app/games/steelfront
 
@@ -39,7 +39,7 @@ The game needs no internet connection and asks for no network permission.
 
 ## עברית
 
-Steel Front WW3 (חזית הפלדה) הוא משחק אסטרטגיה בזמן אמת של ZimeLL Studios. בעמוד הזה יש רק את קובצי ההתקנה של הדמו החינמי.
+Steel Front WW3 (חזית הפלדה) הוא משחק אסטרטגיה בזמן אמת של ZimeLL Studio. בעמוד הזה יש רק את קובצי ההתקנה של הדמו החינמי.
 
 1. הגרסה האחרונה: https://github.com/1001adi/steel-front-ww3/releases/latest
 2. לאנדרואיד מורידים את הקובץ שמסתיים ב `.apk`, פותחים אותו ומאשרים התקנה.
@@ -47,4 +47,4 @@ Steel Front WW3 (חזית הפלדה) הוא משחק אסטרטגיה בזמן 
 4. עמוד המשחק, הטריילר והתמונות: https://play.zimell.app/games/steelfront
 5. הסיפור, הדמויות והאירועים בדיוניים.
 
-© ZimeLL Studios. All rights reserved.
+© ZimeLL Studio. All rights reserved.
