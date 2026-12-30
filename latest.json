@@ -1,20 +1,20 @@
 {
   "game": "steelfront",
-  "version": "0.9.24",
-  "date": "2026-12-29",
-  "page": "https://github.com/1001adi/steel-front-ww3/releases/tag/v0.9.24",
+  "version": "0.9.25",
+  "date": "2026-12-30",
+  "page": "https://github.com/1001adi/steel-front-ww3/releases/tag/v0.9.25",
   "files": {
     "android": {
-      "name": "SteelFront_0.9.24.apk",
-      "url": "https://github.com/1001adi/steel-front-ww3/releases/download/v0.9.24/SteelFront_0.9.24.apk",
-      "size": 1333587862,
-      "sha256": "09d385209449fb4161c21bc9d15f7bc9d74f835886446dd8b4309568ecba3de5"
+      "name": "SteelFront_0.9.25.apk",
+      "url": "https://github.com/1001adi/steel-front-ww3/releases/download/v0.9.25/SteelFront_0.9.25.apk",
+      "size": 1340307095,
+      "sha256": "fa1475e77cab6bc3112cf7630b42e97a3bb3dc771aa54d5c703cf706e32c5bfb"
     },
     "mac": {
-      "name": "SteelFront_0.9.24_mac.zip",
-      "url": "https://github.com/1001adi/steel-front-ww3/releases/download/v0.9.24/SteelFront_0.9.24_mac.zip",
-      "size": 1137704716,
-      "sha256": "78e114a381f07ce9200c289b9427e0e0701e2a766068f81cebe60a0b1e84b2d4"
+      "name": "SteelFront_0.9.25_mac.zip",
+      "url": "https://github.com/1001adi/steel-front-ww3/releases/download/v0.9.25/SteelFront_0.9.25_mac.zip",
+      "size": 1144421905,
+      "sha256": "9de893d8d5e9c210ef2db7e2cfbac70618d2a5450ba49b33e02263e89a5ed382"
     }
   }
 }
